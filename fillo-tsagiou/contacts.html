@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <link rel="stylesheet" href="attributes/css/navbar.css">
+        <link rel="stylesheet" href="attributes/css/contacts.css">
+        <script src="attributes/js/move_page.js"></script>
+        <script src="attributes/js/logout.js"></script>
+        <script src="attributes/js/forms.js"></script>
+    </head>
+    <body>
+        <div id="navbar">
+            <div id="icon"><a href="main.html">FILLO TSAGIOU</a> <img></div>
+            <div id="buttons">
+                <a id="about us" href="about_us.html">ABOUT US</a>
+                <a id="products" href="products.html">PRODUCTS</a>
+                <a id="locations" href="locations.html" >LOCATIONS</a>
+                <a id="contacts" href="contacts.html">CONTACTS</a>
+                <button type="button" id="logout">LOGOUT</button>
+            </div>
+        </div>
+
+<section id="contact">
+  <h2>Write to Us</h2>
+  <p>
+    Whether you seek our blends, wish to share a story, or simply want to say hello —
+    we welcome every note like a whisper carried by the wind.
+    Each message finds its way to our hands, steeped in gratitude and care.
+  </p>
+
+  <form>
+    <label for="name">Your Name</label>
+    <input type="text" name="name" required>
+
+    <label for="email">Your Email</label>
+    <input type="email" name="email" required>
+
+    <label for="message">Your Message</label>
+    <textarea id="message" name="message" rows="6" required></textarea>
+
+      <div class="send-dropdown">
+      <button class="send-toggle">Send Message</button>
+      <div class="send-menu">
+        <button type="submit">This is a high priority message</button>
+        <button type="submit">This is not a high priority message</button>
+      </div>
+    </div>
+  </form>
+
+  <div class="contact-info">
+    <h3>Find Us</h3>
+    <p><strong>Address:</strong> 42 Parnassus Lane, Athens, Greece</p>
+    <p><strong>Email:</strong> hello@fillotsagiou.com</p>
+    <p><strong>Phone:</strong> +30 210 555 1212</p>
+    <p><em>Open Monday–Saturday, 9:00–18:00</em></p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Join Our Team</h2>
+
+  <div class="contact-info">
+    <p>To serve is to care, and to care is to be human. We are constantly searching for kindred spirits who understand that the magic of our house lies not just in our flavors, but in the hands that serve them. If you carry a passion for the small details and a heart for genuine connection, send your words our way. We read every line with the hope that we have found another friend to walk this beautiful path with us.</p>
+    <p><strong>Position:</strong> Tea Sommelier & Shop Assistants</p>
+    <p>Passionate about blends? Send your CV to:  <strong>careers@fillotsagiou.com</strong> <br> Or apply via our online form below!</p>
+    <p><em>Previous experience with herbs is a plus.</em></p>
+  </div>
+
+  <form>
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="age">Age</label>
+    <input type="range" id="age" name="age" required>
+    <p class="agenum">0</p>
+
+    <label for="experience">Experience with Herbs</label>
+    <input type="number" id="experience" name="experience">
+
+
+    <label for="full-time">Work Regime</label>
+    <label for="part-time" style="position: absolute"></label>
+    <p> <input type="radio" id="part-time" name="work-regime" required> Part-Time <br>
+        <input type="radio" id="full-time" name="work-regime" required> Full-Time</p>
+
+    <label for="before">Have You Applied to Us Before? <input type="checkbox" id="before" name="before"></label>
+
+    <label for="position">What Position are You Applying for?</label>
+    <select name="position" id="position">
+      <option value="Tea Somellier">Tea Somellier</option>
+      <option value="Shop Assistant">Shop Assistant</option>
+    </select>
+
+    <label for="more">Anything More We Should Know About You?</label>
+    <textarea id="more" name="more" rows="6"></textarea>
+
+    <div class="send-dropdown">
+      <button class="send-toggle" id="application-send">Send Application</button>
+    </div>
+  </form>
+</section>
+
+
+    </body>
+
+</html>
